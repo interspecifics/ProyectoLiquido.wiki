@@ -1,6 +1,7 @@
-Guia de estimulos para experimento EEG.
+# Guia de estimulos para experimento EEG.
 
-Los primero 5 segundos de los datos son muestras de ruido previas al inicio de las indicaciones
+Los primero 5 segundos de los datos son muestras de ruido previas al inicio de las indicaciones.
+Las indicaciones se presentaron como estimulo audio visual, utilizando un oculus rift como pantalla para simular un espacio aislado. 
 
 **Preparación**
 
